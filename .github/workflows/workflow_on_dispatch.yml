@@ -1,0 +1,36 @@
+# This workflow will run tests using node and then publish a package to GitHub Packages when a release is created
+# For more information see: https://docs.github.com/en/actions/publishing-packages/publishing-nodejs-packages
+
+name: Web E2E Tests
+
+on:
+  workflow_dispatch:
+
+jobs:
+  e2e-tests:
+
+    runs-on: ubuntu-latest
+
+    steps:
+
+      # Clone the project to the machine
+      - uses: actions/checkout@v4
+
+      # Check the installed version
+      - name: Node version
+        run: node --version
+
+      - name: Installing dependencies
+        run: npm install
+
+      - name: Running the tests
+        run: npx cypress run
+
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: reports
+          path: |
+            cypress/reports
+            cypress/screenshots
+            cypress/videos

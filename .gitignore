@@ -1,0 +1,11 @@
+node_modules
+package-lock.json
+.DS_Store
+
+cypress/reports
+cypress/screenshots
+cypress/videos
+log
+results
+npm_install_debug.log
+browserstack.json

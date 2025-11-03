@@ -1,0 +1,20 @@
+{
+  "name": "cypress-automation-exercise-tests",
+  "version": "1.0.0",
+  "description": "End-to-end test automation suite for Automation Exercise website using Cypress framework",
+  "main": "index.js",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "test": "cypress run"
+  },
+  "keywords": ["cypress", "e2e", "testing", "automation", "web-testing", "javascript"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@faker-js/faker": "^10.0.0",
+    "cypress": "^13.6.0",
+    "cypress-mochawesome-reporter": "^4.0.2",
+    "cypress-xpath": "^2.0.1"
+  }
+}

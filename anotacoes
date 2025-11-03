@@ -1,0 +1,42 @@
+Modularization
+
+login
+  fill login form
+  fill registration form
+menu
+  navigate to a specific menu
+cart
+  remove a product
+  proceed to checkout
+  go to cart product details
+registration
+  fill complete registration form
+contact
+  fill contact form
+  attach a file to the form
+products
+  search for a product
+  filter by category
+  add a product to cart
+  navigate to product details
+
+---
+
+1. login -> fill login form
+2. products -> filter by category
+3. products -> add a product to cart
+4. cart -> proceed to checkout
+
+---
+
+1. login -> fill login form
+2. products -> search for a product
+3. products -> add a product to cart
+4. cart -> proceed to checkout
+
+--
+
+modular organization / single page scripts
+   - function
+   - custom commands
+   - classes

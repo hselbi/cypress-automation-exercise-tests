@@ -1,0 +1,8 @@
+{
+  "name": "Test Automation User",
+  "email": "test.automation@example.com",
+  "subject": "Test Automation Inquiry",
+  "message": "This is a test message from the automated test suite for the contact form functionality.",
+  "user": "test-automation-user",
+  "password": "TestPass123!"
+}
